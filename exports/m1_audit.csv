@@ -1,0 +1,7 @@
+step,rows,delta,notes
+Raw orders,340249,0,Source table
+Remove duplicate order_id,336547,-3702,3702 duplicates removed
+Remove test orders,335647,-900,917 raw test rows
+Delivered orders (all 16w),316981,-18666,Excludes REFUNDED & CANCELLED
+Raw UTC rows (legacy_pos),102224,0,Converted to IST (+05:30)
+Raw refund rows,10128,0,Kept for Net GMV & refund rate
