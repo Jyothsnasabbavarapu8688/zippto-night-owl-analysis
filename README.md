@@ -2,7 +2,7 @@
 
 Reproducible DuckDB/Python pipeline, Streamlit dashboard, and CFO decision memo evaluating whether midnight-to-4 AM delivery is margin-positive after fixed night store costs (`₹2,300` per night-enabled store-night, including zero-order nights) and reading out the free-delivery experiment.
 
-- **Live Dashboard:** *(add Streamlit Cloud URL after deploy)*
+- **Live Dashboard:** https://zippto-night-owl-analysis-3hshoso6njbemtlcxyxvna.streamlit.app/
 - **Decision:** **Do not roll out free delivery universally.** Night delivery is **-₹21.52/order** (**-₹631,513.43** since launch across 29,343 night orders, including ₹2,060,800.00 in fixed night store costs) vs. **+₹97.17/order** for Day. The raw `+14.85%` experiment lift (`0.7467` vs `0.6501` orders/user) decays to **+7.47% (NS)** in Week 15 and **-0.03% (null)** in Week 16.
 
 ## Reproducibility Order
