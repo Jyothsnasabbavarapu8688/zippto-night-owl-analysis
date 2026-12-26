@@ -47,14 +47,14 @@ k5.metric("On-Time %", f"{on_time:.2f}%")
 
 c1, c2 = st.columns(2)
 by_city = df.groupby(["city", "hour_band"], as_index=False)["orders"].sum()
-c1.plotly_chart(px.bar(by_city, x="city", y="orders", color="hour_band", barmode="group", title="Orders by City & Hour Band"), use_container_width=True)
+c1.plotly_chart(px.bar(by_city, x="city", y="orders", color="hour_band", barmode="group", title="Orders by City & Hour Band"), width="stretch")
 
 by_hour = df.groupby("hour_ist", as_index=False).agg(orders=("orders", "sum"), margin=("order_level_contrib_margin", "sum"))
-c2.plotly_chart(px.line(by_hour, x="hour_ist", y="orders", markers=True, title="Drill-Down: Orders by Hour (IST)"), use_container_width=True)
+c2.plotly_chart(px.line(by_hour, x="hour_ist", y="orders", markers=True, title="Drill-Down: Orders by Hour (IST)"), width="stretch")
 
 st.subheader("M2 Unit Economics (Including Zero-Order Night Store-Nights)")
-st.dataframe(m2, use_container_width=True)
+st.dataframe(m2, width="stretch")
 
 st.subheader("M4 Experiment Weekly Lift (Free Delivery vs. Control)")
 fig_nov = px.line(novelty, x="week_num", y="lift_pct", markers=True, title="Weekly % Lift in Night Orders / User")
-st.plotly_chart(fig_nov, use_container_width=True)
+st.plotly_chart(fig_nov, width="stretch")
